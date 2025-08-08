@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MPK Oglasi</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background-color: #f9f9f9; color: #333; }
+        header { background-color: #1e3a8a; color: white; padding: 10px 20px; display: flex; align-items: center; justify-content: space-between; }
+        header h1 { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 24px; }
+        header h1 span { color: #facc15; }
+        .search-bar { display: flex; gap: 10px; }
+        .search-bar input { padding: 8px; border: none; border-radius: 5px; width: 250px; }
+        .search-bar button { padding: 8px 12px; border: none; background-color: #ef4444; color: white; border-radius: 5px; cursor: pointer; }
+        nav { background-color: white; padding: 10px 20px; display: flex; flex-wrap: wrap; gap: 15px; border-bottom: 1px solid #ddd; }
+        nav a { text-decoration: none; color: #1e3a8a; font-weight: bold; }
+        main { padding: 20px; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; }
+        .ad-card { background-color: white; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); overflow: hidden; display: flex; flex-direction: column; }
+        .ad-card img { width: 100%; height: 180px; object-fit: cover; }
+        .ad-card .content { padding: 10px; flex: 1; display: flex; flex-direction: column; }
+        .ad-card h3 { margin: 0 0 5px; font-size: 18px; color: #1e3a8a; }
+        .ad-card p { margin: 0 0 5px; font-size: 14px; color: #555; }
+        .ad-card .price { font-weight: bold; color: #ef4444; margin-top: auto; }
+        footer { background-color: #1e3a8a; color: white; text-align: center; padding: 15px; margin-top: 30px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>📢<span>MPK</span> Oglasi</h1>
+    <div class="search-bar">
+        <input type="text" placeholder="Pretraži oglase...">
+        <button>Pretraga</button>
+    </div>
+    <button style="background-color:#facc15; padding:8px 12px; border:none; border-radius:5px; cursor:pointer;">Postavi oglas</button>
+</header>
+
+<nav>
+    <a href="#">🚗 Vozila</a>
+    <a href="#">🏠 Nekretnine</a>
+    <a href="#">🔧 Alati</a>
+    <a href="#">🚜 Poljoprivreda</a>
+    <a href="#">📱 Tehnika</a>
+    <a href="#">💼 Posao</a>
+    <a href="#">🐶 Ljubimci</a>
+    <a href="#">📦 Sve kategorije</a>
+</nav>
+
+<main>
+    <div class="ad-card">
+        <img src="https://via.placeholder.com/300x180?text=Traktor+IMT" alt="Traktor">
+        <div class="content">
+            <h3>Traktor IMT 539</h3>
+            <p>Godina: 1985 • Lokacija: Užice</p>
+            <div class="price">3.800 €</div>
+        </div>
+    </div>
+
+    <div class="ad-card">
+        <img src="https://via.placeholder.com/300x180?text=Stan+Beograd" alt="Stan">
+        <div class="content">
+            <h3>Stan 45m² Beograd</h3>
+            <p>Vračar • Renoviran</p>
+            <div class="price">450 € mesečno</div>
+        </div>
+    </div>
+
+    <div class="ad-card">
+        <img src="https://via.placeholder.com/300x180?text=Motor" alt="Motor">
+        <div class="content">
+            <h3>Yamaha MT-07</h3>
+            <p>Godina: 2019 • 12.000km</p>
+            <div class="price">6.200 €</div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <p>© 2025 MPK Oglasi | Sva prava zadržana</p>
+</footer>
+
+</body>
+</html>
